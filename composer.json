@@ -1,0 +1,41 @@
+{
+    "name": "ua0leg/yii2-mcp",
+    "description": "Yii2 MCP server module: Streamable HTTP endpoint, optional OAuth 2.1 for Claude connectors, and in-process tool runner",
+    "keywords": ["yii2", "extension", "mcp", "model-context-protocol", "oauth", "claude", "ai"],
+    "type": "yii2-extension",
+    "minimum-stability": "stable",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ua0leg\\Yii2Mcp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Oleg",
+            "email": "9407674@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "yiisoft/yii2": "~2.0.45",
+        "mcp/sdk": "^0.9.0",
+        "nyholm/psr7": "^1.8",
+        "symfony/psr-http-message-bridge": "^7.0"
+    },
+    "support": {
+        "issues": "https://github.com/ua0leg/yii2-mcp/issues",
+        "source": "https://github.com/ua0leg/yii2-mcp"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    }
+}
