@@ -75,6 +75,7 @@ If not on Packagist yet, use VCS or a path repo:
 | `userClass` | Identity class (required) | — |
 | `accessChecker` | `fn(IdentityInterface): bool` | allow all |
 | `loginFormClass` | Required when `enableOauth` | — |
+| `forceLogin` | Always show the login form on `/oauth/authorize`; ignore the browser web session | `false` |
 | `toolClasses` | Classes for `LocalMcpRunner` | `[]` |
 
 ### Step 3 — URL rules (manual)

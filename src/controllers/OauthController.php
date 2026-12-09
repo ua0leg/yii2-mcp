@@ -81,6 +81,11 @@ class OauthController extends Controller
 
         $this->oauth()->ensureClient((string) $params['client_id'], (string) $params['redirect_uri']);
 
+        if ($module->forceLogin) {
+            Yii::$app->user->enableSession = false;
+            Yii::$app->user->enableAutoLogin = false;
+        }
+
         $complete = function (IdentityInterface $user) use ($params, $module) {
             if (!$module->canAccess($user)) {
                 return null;

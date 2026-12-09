@@ -86,6 +86,12 @@ class Module extends BaseModule
 
     public string $loginPasswordAttribute = 'password';
 
+    /**
+     * Always show the login form on /oauth/authorize, even if the browser has a signed-in web session.
+     * The web session is not used or changed; the OAuth login is in-memory only.
+     */
+    public bool $forceLogin = false;
+
     /** Title / heading on the OAuth authorize page */
     public string $authorizeTitle = 'MCP — Sign in';
 
